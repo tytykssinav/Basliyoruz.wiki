@@ -1,0 +1,3 @@
+2020 yks sınavlarına sayılı günler kaldı. Artık adaylar son hazırlıklarını yapıyorlar. pandemi sebebi ile yks tarihi ve tyt sınav süresinde değişikliğe gidildi. yks haber ve yks duyurularını veren sınava yardımcı siteniz [sinav giris yerleri aciklandimi yks](https://www.tyt-yks.org/2020/01/yks-snav-giris-yerleri-ne-zaman.html) sorusuna cevap verdi. siteye girecek tyt konuları ve soru dağılımları, ayt konuları ve soru dağılımları, ydt konuları ve soru dağılımları ile yks konuları, yks duyuruları, yks sınav giriş yerleri gibi bir çok bilgiye erişebilirsiniz.
+
+sınava girecek adaylara başarılar dileriz.
